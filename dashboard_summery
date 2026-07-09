@@ -1,0 +1,74 @@
+🌸 FNP Sales Analysis Dashboard
+📌 Overview
+
+The FNP Sales Analysis Dashboard is an interactive Microsoft Excel dashboard designed to analyze sales performance and provide meaningful business insights for Ferns N Petals (FNP). The dashboard transforms raw sales data into visually appealing reports using Pivot Tables, Pivot Charts, KPI cards, and Slicers, enabling users to monitor key business metrics and identify sales trends efficiently.
+
+🚀 Features
+📊 Interactive dashboard with dynamic filters (Slicers)
+💰 KPI cards displaying Total Revenue and Total Orders
+🎉 Revenue analysis by occasion (Birthday, Anniversary, Diwali, Valentine's Day, etc.)
+📦 Revenue breakdown by product category
+🏙️ Top 10 cities based on customer orders
+📅 Monthly revenue trend analysis
+⭐ Top 5 products by revenue
+🕒 Revenue distribution by order hour
+📈 Dynamic Pivot Tables and Pivot Charts for business reporting
+📈 Key Insights
+Generated a total revenue of ₹586,176 from 1,000 customer orders.
+Identified the highest-performing occasions contributing to sales.
+Analyzed monthly sales trends to determine seasonal demand.
+Determined top-performing products and product categories.
+Identified cities with the highest customer orders.
+Visualized customer purchasing patterns based on order time.
+🛠️ Tools & Technologies
+Microsoft Excel
+Pivot Tables
+Pivot Charts
+Slicers
+KPI Cards
+Data Visualization
+Dashboard Design
+📊 Dashboard Components
+Total Revenue KPI
+Total Orders KPI
+Revenue by Occasion
+Revenue by Category
+Top 10 Cities by Orders
+Monthly Revenue Trend
+Top 5 Products by Revenue
+Revenue by Order Hour
+Interactive Filters
+📁 Dataset
+
+The dataset contains sales transaction details including:
+
+Order Date
+Delivery Date
+Occasion
+Product Category
+Product Name
+City
+Quantity
+Revenue
+Order Time
+🎯 Objective
+
+The objective of this project is to demonstrate how Microsoft Excel can be used as a powerful business intelligence tool to transform raw sales data into interactive dashboards that support data-driven decision-making and business performance analysis.
+
+
+
+📚 Skills Demonstrated
+Data Cleaning
+Data Analysis
+Data Visualization
+Dashboard Development
+Business Intelligence
+KPI Reporting
+Microsoft Excel
+Analytical Thinking
+⭐ Future Enhancements
+Build the dashboard in Power BI for enhanced interactivity.
+Integrate SQL as a data source.
+Add Year-over-Year (YoY) and Month-over-Month (MoM) growth analysis.
+Include customer segmentation and profitability metrics.
+Automate dashboard updates using Power Query.
